@@ -8,9 +8,9 @@ Os sistemas de controlo de versões, tal como o [Git](http://git-scm.com/), têm
 
 Adicionalmente, os sistemas de controlo de versão distribuídos, tais como o Git têm como vantagem adicional:
 
-* Suportar diferentes pontos de armazenamento 
-* Não existir um ponto único de falha 
-* Funcionar sem rede
+* Suportar diferentes pontos de armazenamento (locais ou remotos)
+* Não existir um ponto único de falha (quando existem vários pontos de armazenamento)
+* Permitir o funcionamento sem rede (armazenamento local)
 
 As vantagens da utilização destes sistemas são:
 
@@ -45,9 +45,9 @@ A utilização do Gradle, ou de ferramentas similares, apresenta as seguintes va
 
 * Simplificação da realização das tarefas, como a compilação ou a execução dos testes, através da automatização da sua realização. Este aspecto é especialmente importante em tarefas que envolvem a execução de mais do que um comando por uma ordem bem definida.
 * Consistência de processos e redução de erros, ao minimizar a intervenção humana na realização da tarefa.
-* Integração com ferramentas externas, como por exemplo em cenários de  [integração contínua](http://martinfowler.com/articles/continuousIntegration.html).
-* Simplificação da geração da aplicação em múltiplos computadores, nomeadamente diferentes daqueles onde é desenvolvida.
-* No contexto da unidade curricular de Laboratório de Software, é requisito que o projecto desenvolvido seja completamente construído, instalado e testado através da execução de _tasks_ Gradle.
+
+* Simplificação da distribuição da aplicação em múltiplos computadores, nomeadamente diferentes daqueles onde é desenvolvida.
+* No contexto da unidade curricular de Modelação e Padrões de Desenho, é requisito que o projecto desenvolvido possa ser completamente construído, instalado e testado através da execução de _tasks_ Gradle.
 
 ## Organização de pastas e ficheiros
 
